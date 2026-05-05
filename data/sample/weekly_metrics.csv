@@ -1,0 +1,13 @@
+client,source,channel,metric,unit,previous_week,current_week,good_direction,warn_threshold,critical_threshold,note
+Acme SaaS,GA4,Website,Sessions,count,10000,11800,up,0.10,0.25,Landing page refresh went live on Monday
+Acme SaaS,GA4,Website,Engaged Sessions,count,6100,7050,up,0.10,0.25,Engagement rate held while traffic grew
+Acme SaaS,GA4,Website,Demo Requests,count,42,39,up,0.10,0.25,Demo form conversion softened after traffic mix shifted
+Acme SaaS,Google Search Console,SEO,Organic Clicks,count,1200,810,up,0.10,0.25,Two high-value comparison pages lost rankings
+Acme SaaS,Google Search Console,SEO,Organic CTR,percent,0.031,0.024,up,0.10,0.25,Impressions rose but titles did not win the click
+Acme SaaS,Google Ads,Paid Search,Spend,currency,6800,7200,neutral,0.15,0.30,Budget stayed inside weekly guardrail
+Acme SaaS,Google Ads,Paid Search,Cost per Lead,currency,92,74,down,0.10,0.25,Lead quality unchanged in CRM spot check
+Acme SaaS,Google Ads,Paid Search,Conversions,count,0,12,up,0.10,0.25,New competitor campaign launched with no prior baseline
+Acme SaaS,LinkedIn Ads,Paid Social,Cost per Lead,currency,188,241,down,0.10,0.25,Audience expansion added cheaper clicks but weaker leads
+Acme SaaS,HubSpot,CRM,SQLs,count,9,13,up,0.10,0.25,Sales accepted more leads from paid search
+Acme SaaS,HubSpot,CRM,No Show Rate,percent,0.18,0.27,down,0.10,0.25,Calendar reminder emails were paused during migration
+Acme SaaS,Manual QA,Tracking,Tagged Campaign Coverage,percent,0.94,0.71,up,0.10,0.25,One paid social launch used unapproved UTMs
